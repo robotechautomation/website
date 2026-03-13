@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ROBOTECH AUTOMATION</title>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0f2027;
+color:white;
+}
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+header{
+text-align:center;
+background:white;
+color:black;
+padding:25px;
+}
+
+header h1{font-size:40px;}
+
+header h2{color:#0077ff;}
+
+header h3{color:orange;}
+
+.location{color:green;font-weight:bold;}
+
+.first{color:red;font-weight:bold;}
+
+.hero{
+position:relative;
+height:500px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero video{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+.hero-text{
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:10px;
+}
+
+.experience{
+font-size:36px;
+color:#00ffcc;
+font-weight:bold;
+margin-top:10px;
+}
+
+.robot{
+position:fixed;
+bottom:20px;
+left:-120px;
+font-size:70px;
+animation:walk 18s linear infinite;
+}
+
+@keyframes walk{
+0%{left:-120px;}
+100%{left:110%;}
+}
+
+.section{
+padding:70px 10%;
+text-align:center;
+}
+
+.course-container{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+}
+
+.card{
+background:white;
+color:black;
+width:320px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+margin:15px;
+font-size:22px;
+}
+
+.card p{
+padding:5px 20px;
+}
+
+.price{
+color:#ff6600;
+font-weight:bold;
+}
+
+.counter-section{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+background:#0077ff;
+padding:60px 10%;
+}
+
+.counter{
+font-size:40px;
+font-weight:bold;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px 10%;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.form-section{
+background:white;
+color:black;
+padding:70px 10%;
+}
+
+form{
+max-width:500px;
+margin:auto;
+background:#f2f2f2;
+padding:30px;
+border-radius:15px;
+}
+
+form input,form select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#0077ff;
+color:white;
+border:none;
+padding:15px;
+width:100%;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+.contact{
+text-align:center;
+padding:30px;
+font-size:20px;
+background:#111;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+
+<h1><b>ROBOTECH AUTOMATION</b></h1>
+
+<h2>INSPIRING TECHNOLOGY</h2>
+
+<h3>EDUCATION , RESERCH AND TRAINING</h3>
+
+<p>Start your journey today</p>
+
+<p class="location">At :- ROURKELA , SECTOR 16</p>
+
+<p class="first">First time at ROURKELA</p>
+
+</header>
+
+<section class="hero">
+
+<video autoplay muted loop>
+<source src="https://cdn.coverr.co/videos/coverr-robotics-lab-technology-5173/1080p.mp4">
+</video>
+
+<div class="hero-text">
+
+<h1>Build Real Robots & Learn Future Technology</h1>
+
+<h2 class="experience">20+ YEARS OF EXPERIENCE</h2>
+
+</div>
+
+</section>
+
+<div class="robot">🤖</div>
+
+<section class="section">
+
+<h2>Our Courses</h2>
+
+<div class="course-container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581092583537-20d51b4b4f1b">
+<h3>Robotics Course</h3>
+<p>Students learn to design and assemble real robots with sensors, motors and controllers.</p>
+<p class="price">Course Fees : ₹6000</p>
+<p><b>Class Level :</b> Standard 4th to 12th</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc">
+<h3>Math & Science Classes</h3>
+<p>Strong foundation in Mathematics and Science with concept based learning.</p>
+<p class="price">Fees : ₹6000 – ₹10000</p>
+<p><b>Class Level :</b> Standard 4th to 10th</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0">
+<h3>Complete Program</h3>
+<p><b>Robotics + Math + Science</b></p>
+<p class="price">₹10000 – ₹18000 / Year</p>
+<p><b>All-in-one technology learning program</b></p>
+</div>
+
+</div>
+
+</section>
+
+<section class="counter-section">
+
+<div>
+<div class="counter" data-target="4000">0</div>
+<p>Students Trained</p>
+</div>
+
+<div>
+<div class="counter" data-target="20">0</div>
+<p>Years Experience</p>
+</div>
+
+<div>
+<div class="counter" data-target="300">0</div>
+<p>Projects Built</p>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Student Gallery</h2>
+</section>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780">
+<img src="https://images.unsplash.com/photo-1581091870627-3b4c3c4cde70">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+
+</div>
+
+<section class="form-section">
+
+<h2 style="text-align:center">Book a Demo Class</h2>
+
+<form id="demoForm">
+
+<input type="text" name="student" placeholder="Student Name *" required>
+<input type="text" name="parent" placeholder="Parent Name *" required>
+<input type="email" name="email" placeholder="Email Address *" required>
+<input type="text" name="mobile" placeholder="Mobile Number *" required>
+<input type="text" name="school" placeholder="School / College Name *" required>
+<input type="text" name="classname" placeholder="Class / Year *" required>
+
+<select name="course" required>
+
+<option value="">Select Course *</option>
+<option>Robotics Classes</option>
+<option>Math & Science Classes</option>
+<option>Robotics + Math + Science</option>
+
+</select>
+
+<button type="submit">ENROLL NOW</button>
+
+</form>
+
+</section>
+
+<div class="contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 7978309097</p>
+<p>📞 8984007254</p>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/917978309097?text=I%20AM%20INTERESTED%20TO%20JOIN">
+WhatsApp
+</a>
+
+<script>
+
+/* PARTICLES */
+
+particlesJS("particles-js",{
+particles:{
+number:{value:70},
+size:{value:3},
+move:{speed:2}
+}
+});
+
+/* COUNTER */
+
+const counters=document.querySelectorAll('.counter');
+
+counters.forEach(counter=>{
+const update=()=>{
+const target=+counter.getAttribute('data-target');
+const count=+counter.innerText;
+const inc=target/200;
+
+if(count<target){
+counter.innerText=Math.ceil(count+inc);
+setTimeout(update,20);
+}else{
+counter.innerText=target + "+";
+}
+};
+update();
+});
+
+
+/* GOOGLE SHEET FORM SUBMIT */
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbxB8pVqhbkTMTkGC2lezNgbiSxXrYwHXIAJwYQODd3sJKS0GBrOfyyt3qUg7Nq9EcI/exec";
+
+const form = document.getElementById('demoForm');
+
+form.addEventListener('submit', e => {
+
+e.preventDefault();
+
+const data = {
+
+timestamp: new Date().toLocaleString(),
+
+student: form.student.value,
+parent: form.parent.value,
+email: form.email.value,
+mobile: form.mobile.value,
+school: form.school.value,
+classname: form.classname.value,
+course: form.course.value
+
+};
+
+fetch(scriptURL, {
+
+method: "POST",
+body: JSON.stringify(data)
+
+})
+.then(response => {
+
+alert("Form submitted successfully");
+form.reset();
+
+})
+.catch(error => alert("Error submitting form"));
+
+});
+
+</script>
+
+</body>
+</html>
